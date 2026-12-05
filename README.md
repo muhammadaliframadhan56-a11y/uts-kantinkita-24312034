@@ -47,3 +47,28 @@ uts-kantinkita-24312034/
 
 ## 6. Status Proyek
 Proyek KantinKita merupakan proyek Ujian Tengah Semester mata kuliah Proyek Perangkat Lunak.
+
+## Cara Menggunakan Repositori
+
+Ikuti langkah berikut untuk menggunakan dan mempelajari repositori KantinKita:
+
+1. Buka halaman repositori KantinKita di GitHub.
+2. Klik tombol **Code**, kemudian salin URL repositori.
+3. Buka terminal atau Git Bash.
+4. Jalankan perintah berikut untuk mengunduh repositori:
+
+   ```bash
+   git clone https://github.com/muhammadaliframadhan56-a11y/uts-kantinkita-24312034.git
+   ```
+
+5. Masuk ke folder proyek:
+
+   ```bash
+   cd uts-kantinkita-24312034
+   ```
+
+6. Buka folder proyek menggunakan Visual Studio Code.
+7. Buka folder `docs` untuk membaca dokumentasi visi produk, ruang lingkup, kebutuhan sistem, dan user stories.
+8. Buka menu **Issues** di GitHub untuk melihat daftar pekerjaan, prioritas, dan status pengembangan KantinKita.
+
+**Catatan:** Repositori ini digunakan untuk pengelolaan proyek dan dokumentasi KantinKita. Fitur aplikasi belum dijalankan melalui repositori ini.
