@@ -2,9 +2,14 @@
 # User Stories KantinKita
 
 ## 1. Mahasiswa
-**US-01: Melihat Daftar Menu**
 
-Sebagai mahasiswa, saya ingin melihat daftar menu makanan dan minuman agar dapat mengetahui pilihan makanan yang tersedia.
+## US-01 — Melihat Daftar Menu
+
+Sebagai mahasiswa, saya ingin melihat daftar menu kantin agar dapat memilih makanan yang ingin dibeli.
+
+**Issue terkait:** #2
+
+**Prioritas:** Tinggi
 
 Issue terkait: #2
 
